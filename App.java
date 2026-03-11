@@ -4,5 +4,6 @@ public class App {
 		init b=5;
 		System.out.println("The addition:"+(a+b));
 		System.out.println("The subtraction:"+(a-b));
+		System.out.println("The Product:"+(a*b));
 	}
 }
